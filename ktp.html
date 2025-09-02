@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Template KTP (Contoh)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #d9e6ef;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .ktp {
+      width: 860px;
+      height: 540px;
+      background: #f4f9fb;
+      border: 2px solid #000;
+      border-radius: 12px;
+      padding: 20px 30px;
+      position: relative;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+
+      background-image: url('background.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .header {
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .header h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+    .header h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+    .content {
+      display: flex;
+      justify-content: space-between;
+    }
+    .left {
+      width: 65%;
+      font-size: 15px;
+      line-height: 1.6em;
+    }
+    .left table {
+      width: 100%;
+    }
+    .left td:first-child {
+      width: 170px;
+      font-weight: bold;
+    }
+    .left td:nth-child(2) {
+      width: 20px;
+    }
+    .indent-label td:first-child {
+    padding-left: 40px; /* nilai bisa diubah sesuai kebutuhan */
+    }
+    .photo {
+      width: 200px;
+      height: 250px;
+      background: #ddd;
+      border: 2px solid #000;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 12px;
+    }
+    .photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* supaya foto ter-crop rapi */
+    }
+    .footer {
+      position: absolute;
+      bottom: 20px;
+      right: 40px;
+      text-align: center;
+      font-size: 14px;
+    }
+    .watermark {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-25deg);
+      font-size: 60px;
+      color: rgba(255,0,0,0.15);
+      font-weight: bold;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ktp">
+    <div class="header">
+      <h2>PROVINSI DKI JAKARTA</h2>
+      <h3>KOTA JAKARTA BARAT</h3>
+    </div>
+    <div class="content">
+      <div class="left">
+        <table>
+          <tr><td>NIK</td><td>:</td><td>535240139</td></tr>
+          <tr><td>Nama</td><td>:</td><td>CARLO FAGASTO</td></tr>
+          <tr><td>Tempat/Tgl Lahir</td><td>:</td><td>JAKARTA, 17-01-2006</td></tr>
+          <tr><td>Jenis Kelamin</td><td>:</td><td>LAKI-LAKI &nbsp;&nbsp;&nbsp;Gol. Darah: B</td></tr>
+          <tr><td>Alamat</td><td>:</td><td>Jl. ALAMAT No. 123</td></tr>
+          <tr class="indent-label"><td>RT/RW</td><td>:</td><td>001/002</td></tr>
+          <tr class="indent-label"><td>Kel/Desa</td><td>:</td><td>Kelurahan</td></tr>
+          <tr class="indent-label"><td>Kecamatan</td><td>:</td><td>Kecamatan</td></tr>
+          <tr><td>Agama</td><td>:</td><td>KRISTEN</td></tr>
+          <tr><td>Status Perkawinan</td><td>:</td><td>BELUM KAWIN</td></tr>
+          <tr><td>Pekerjaan</td><td>:</td><td>PELAJAR/MAHASISWA</td></tr>
+          <tr><td>Kewarganegaraan</td><td>:</td><td>WNI</td></tr>
+          <tr><td>Berlaku Hingga</td><td>:</td><td>SEUMUR HIDUP</td></tr>
+        </table>
+      </div>
+      <div class="right">
+        <div class="photo">
+            <img src="foto.jpg" alt="Foto KTP" />
+        </div>
+
+    </div>
+    <div class="footer">
+      <p>KOTA JAKARTA BARAT</p>
+      <p>01-09-2025</p>
+    </div>
+  </div>
+</body>
+</html>
